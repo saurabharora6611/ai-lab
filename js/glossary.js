@@ -1,5 +1,17 @@
 (window.AI = window.AI || { concepts: [], glossary: [] }).glossary = [
   // [term, concept id, definition, example]
+  ['Transformer', 'transformers', 'A neural network architecture built on self-attention, behind GPT, Claude, Llama and BERT.', 'Introduced in “Attention Is All You Need” (2017).'],
+  ['Attention', 'transformers', 'A mechanism that lets a model weigh how relevant each part of the input is to each other part.', '“it” attending strongly to “cat”.'],
+  ['Self-attention', 'transformers', 'Attention where every token in a sequence scores every other token in the same sequence.', 'Each word in a sentence looks at all the others.'],
+  ['Query, key, value', 'transformers', 'The three vectors each token makes for attention: what it seeks, what it offers, what it passes on.', 'softmax(Q·Kᵀ/√d)·V'],
+  ['Multi-head attention', 'transformers', 'Several attention heads run in parallel, each learning a different kind of relationship.', 'One head tracks grammar, another tracks names.'],
+  ['Positional encoding', 'transformers', 'Position information added to token embeddings so the model knows word order.', 'Telling “dog bites man” from “man bites dog”.'],
+  ['Feed-forward layer', 'transformers', 'A small neural network applied to each token separately inside a transformer block.', 'Runs right after attention in every block.'],
+  ['Softmax', 'transformers', 'A function that turns a list of scores into probabilities that add up to 1.', '[2.0, 1.0, 0.1] → [0.66, 0.24, 0.10]'],
+  ['Logits', 'transformers', 'The raw scores a model gives every possible next token before softmax.', 'Paris: 9.1, Lyon: 6.4, …'],
+  ['Temperature', 'transformers', 'A setting that controls how random next-token sampling is.', '0.2 for factual answers, 1.0 for brainstorming.'],
+  ['Encoder', 'transformers', 'The part of a transformer that reads the whole input to build an understanding of it.', 'BERT is encoder-only.'],
+  ['Decoder', 'transformers', 'The part of a transformer that generates output one token at a time, seeing only earlier tokens.', 'GPT and Claude are decoder-only.'],
   ['Agent', 'agents', 'A system where a language model decides its own steps and uses tools in a loop to reach a goal.', 'A coding agent that edits files and reruns tests until they pass.'],
   ['Agent loop', 'agents', 'The repeating cycle of think, act, observe that drives an agent.', 'Search → read results → search again with a better query.'],
   ['ReAct', 'agents', 'Reasoning + Acting: a pattern where the model alternates short reasoning steps with tool actions.', '“I need today’s price, so I will call get_price.”'],

@@ -4,7 +4,7 @@ const C = D.concepts;
 const G = D.glossary;
 const byId = {};
 C.forEach(c => { byId[c.id] = c; });
-const ORDER = ['agents', 'huggingface', 'colab', 'tools'];
+const ORDER = ['agents', 'huggingface', 'colab', 'tools', 'transformers'];
 C.sort((a, b) => ORDER.indexOf(a.id) - ORDER.indexOf(b.id));
 const app = document.getElementById('app');
 const esc = s => String(s).replace(/[&<>"']/g, ch => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[ch]));
@@ -571,7 +571,7 @@ function progressView() {
   const st = C.map(c => [c, cstats(c)]);
   const medals = [
     ['First steps', 'Finish any lesson', st.some(([, s]) => s.lesson)],
-    ['Full path', 'Finish all four lessons', st.every(([, s]) => s.lesson)],
+    ['Full path', 'Finish every lesson', st.every(([, s]) => s.lesson)],
     ['Quiz ace', 'Score 20/20 on any quiz', st.some(([c, s]) => s.best === c.quiz.length)],
     ['Card shark', 'Mark every card Easy in one concept', st.some(([c, s]) => s.easy === c.cards.length)],
     ['On a roll', 'Study on 3 different days', P.days.length >= 3],

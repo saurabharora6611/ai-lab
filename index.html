@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>AI Lab: learn AI by doing</title>
-<meta name="claude:search" content="An interactive website for learning AI concepts by doing, in the style of hands-on lesson apps. Each concept (AI agents, Hugging Face, Google Colab, tool calling) has a step-by-step lesson with instant feedback, an explainer with real-world analogies, flip flashcards, a clickable mind map, an animated architecture diagram and a 20-question quiz. It also has a searchable glossary, a mixed revision mode and a progress page, in a calm grey-green look with teal and orange accents.">
+<meta name="claude:search" content="An interactive website for learning AI concepts by doing, in the style of hands-on lesson apps. Each concept (AI agents, Hugging Face, Google Colab, tool calling, transformers) has a step-by-step lesson with instant feedback, an explainer with real-world analogies, flip flashcards, a clickable mind map, an animated architecture diagram and a 20-question quiz. It also has a searchable glossary, a mixed revision mode and a progress page, in a calm grey-green look with teal and orange accents.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Crect width=%2232%22 height=%2232%22 rx=%228%22 fill=%22%2314201C%22/%3E%3Cg fill=%22none%22 stroke=%22%235EEAD4%22 stroke-width=%222.6%22 stroke-linecap=%22round%22%3E%3Ccircle cx=%229%22 cy=%2216%22 r=%223%22/%3E%3Ccircle cx=%2323%22 cy=%229%22 r=%223%22/%3E%3Ccircle cx=%2323%22 cy=%2223%22 r=%223%22/%3E%3Cpath d=%22M11.7 14.6l8.6-4.2M11.7 17.4l8.6 4.2%22/%3E%3C/g%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -80,7 +80,7 @@ footer{border-top:1px solid var(--line);padding:24px 0;color:var(--faint);font-s
 .log div{background:var(--soft);border-radius:10px;padding:8px 12px}
 .log b{color:var(--hot-ink)}
 .log .goal{background:var(--acc-soft)}
-.cc{--cc:var(--b0)}.cc.huggingface{--cc:var(--b1)}.cc.colab{--cc:var(--b3)}.cc.tools{--cc:var(--b2)}
+.cc{--cc:var(--b0)}.cc.huggingface{--cc:var(--b1)}.cc.colab{--cc:var(--b3)}.cc.tools{--cc:var(--b2)}.cc.transformers{--cc:var(--b4)}
 .ccard{background:var(--card);border-radius:18px;box-shadow:var(--shadow);padding:22px;display:flex;flex-direction:column;gap:12px;border-top:6px solid var(--cc)}
 .ccard h3 a{color:var(--ink);text-decoration:none}
 .ccard .bar>span{background:var(--cc)}
@@ -236,6 +236,7 @@ details p{margin-top:8px;color:var(--mut)}
 <script src="js/data-huggingface.js"></script>
 <script src="js/data-colab.js"></script>
 <script src="js/data-tools.js"></script>
+<script src="js/data-transformers.js"></script>
 <script src="js/glossary.js"></script>
 <script src="js/app.js"></script>
 </body>
